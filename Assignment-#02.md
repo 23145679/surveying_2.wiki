@@ -1,6 +1,6 @@
 Assignment #02
 
-1.data pre-processing  
+1.Data pre-processing  
 
 ![image](https://user-images.githubusercontent.com/112858449/189872391-18b66b5d-9b36-4ccd-a12a-cff1cb6420fb.png)
   
@@ -13,10 +13,11 @@ Assignment #02
 ![image](https://user-images.githubusercontent.com/112858449/189875725-18db483b-6ed7-4cf2-bc94-dc6b2ca9b5fe.png)  
 
 3.Join data
-![image](https://user-images.githubusercontent.com/112858449/189876337-2925f728-ff03-403b-810f-d0bd1d20de85.png)
+![image](https://user-images.githubusercontent.com/112858449/189876337-2925f728-ff03-403b-810f-d0bd1d20de85.png)  
 
 4.Export data
-![image](https://user-images.githubusercontent.com/112858449/189878061-c3f914a9-4c26-43b8-9623-3e5c3d702a32.png)
+![image](https://user-images.githubusercontent.com/112858449/189878061-c3f914a9-4c26-43b8-9623-3e5c3d702a32.png)  
+
 
 ![image](https://user-images.githubusercontent.com/112858449/189880182-6e5e08f1-2dc8-47c4-828b-05507f9b8108.png)  
 5.Result  
