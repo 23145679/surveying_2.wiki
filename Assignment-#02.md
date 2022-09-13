@@ -15,6 +15,7 @@ Assignment #02
 3.Join data
 ![image](https://user-images.githubusercontent.com/112858449/189876337-2925f728-ff03-403b-810f-d0bd1d20de85.png)  
 
+
 4.Export data
 ![image](https://user-images.githubusercontent.com/112858449/189878061-c3f914a9-4c26-43b8-9623-3e5c3d702a32.png)  
 
