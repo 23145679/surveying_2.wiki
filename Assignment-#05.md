@@ -33,4 +33,19 @@ osm 좌표계 확인
  추출한 에어비앤비 숙소중 런던에 있는 것만 뽑아내기  
 
 ![에어비앤비 개수 색으로 나타내기](https://user-images.githubusercontent.com/112858449/198932523-9f362528-2a98-4535-99f0-38fed7f78da3.PNG)
- 런던 자치구 지도 파일과 결합
+ 런던 자치구 지도 파일과 결합  
+ 
+![레이어스타일 저장](https://user-images.githubusercontent.com/112858449/198933545-cc0df201-f2dc-4470-a6db-f26854c89966.PNG)
+  레이어 스타일 저장해서 두 지도에 동일하게 적용시키기   
+![인쇄 레이아웃 에어비앤비](https://user-images.githubusercontent.com/112858449/198933608-d4c2b2c2-806f-4095-be55-af3d80b0efe5.PNG)  
+인쇄 레이아웃에 에어비앤비 지도만 추가하기    
+![image](https://user-images.githubusercontent.com/112858449/198933895-d90b1317-f3f8-437c-93e9-67cdf22be3d6.png)  
+에어비앤비 지도는 잠그고 나머지 호텔 지도 추가  
+![image](https://user-images.githubusercontent.com/112858449/198935918-7ff95f38-65a3-4332-b56c-fb6a911d9e35.png)  
+범례 추가 
+![image](https://user-images.githubusercontent.com/112858449/198938376-ed5a51a0-42aa-4a93-9029-e99286bf0aff.png)  
+영국 지도를 추가하고 도시들을 나타내기
+
+
+
+
